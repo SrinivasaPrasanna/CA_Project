@@ -1,0 +1,2 @@
+LIGHT=https://hc.example/light
+FULL=https://hc.example/full

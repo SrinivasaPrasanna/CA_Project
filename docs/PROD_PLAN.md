@@ -1,0 +1,4 @@
+- Container: ops/Dockerfile
+- Scheduler: ops/cron.d/taiyo
+- State: data/state.db
+- Publishing: data/out/YYYY-MM-DD and data/out/latest

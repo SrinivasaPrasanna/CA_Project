@@ -1,0 +1,8 @@
+.venv
+__pycache__/
+*.pyc
+data/out/
+data/logs/
+data/state.db
+.git
+.DS_Store

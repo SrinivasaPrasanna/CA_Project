@@ -1,0 +1,1 @@
+- Use LLMs for source discovery and optional field inference under strict schema.
